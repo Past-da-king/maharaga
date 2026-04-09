@@ -1,0 +1,4 @@
+websockets>=12.0
+neonize>=0.3.16
+python-dotenv
+httpx

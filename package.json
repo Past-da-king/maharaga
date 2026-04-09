@@ -1,0 +1,32 @@
+{
+  "name": "maharaga",
+  "version": "1.0.0",
+  "description": "WhatsApp + Qwen Code bridge system",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "node start.js",
+    "start": "node start.js",
+    "build": "tsc",
+    "qwen": "tsx watch src/index.ts",
+    "neonize": "python src/neonize/bot.py",
+    "service:install": "node install-service.js",
+    "service:uninstall": "node uninstall-service.js",
+    "service:start": "net start MaharagaBot",
+    "service:stop": "net stop MaharagaBot",
+    "service:status": "sc query MaharagaBot",
+    "service:logs": "powershell -Command \"Get-ChildItem logs\\ -Filter '*.log' | Sort-Object LastWriteTime -Descending | Select-Object -First 1 | Get-Content -Wait -Tail 50\""
+  },
+  "dependencies": {
+    "@qwen-code/sdk": "^0.1.1",
+    "better-sqlite3": "^9.4.3",
+    "node-windows": "^1.0.0-beta.8",
+    "ws": "^8.16.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.9",
+    "@types/ws": "^8.5.10",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}

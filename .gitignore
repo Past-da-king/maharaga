@@ -1,0 +1,14 @@
+node_modules/
+dist/
+memory/
+*.db
+.env
+.neonize/
+__pycache__/
+*.pyc
+.DS_Store
+temp/
+daemon/
+docs/
+logs/
+
